@@ -36,6 +36,12 @@ aucun lockfile vide n'est ajouté. `mise tasks ls` liste les tâches.
 
 Tests de l'outillage : `bash tests/tooling/setup.sh`.
 
+Le workflow **Mise setup validation** teste Linux, macOS, Windows Git Bash
+et WSL lorsqu'une PR quitte le brouillon, ou à la demande. Pour reproduire les
+contrôles dans un checkout de test : `bash scripts/validate-mise.sh`. Les
+opérations de setup sont effectuées dans des clones temporaires, supprimés en
+fin de validation.
+
 ## Titres de PR et notes de release
 
 Le workflow partagé `check-jira-pr-title.yml` exige un titre de PR de la forme
