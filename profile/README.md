@@ -14,3 +14,5 @@ Time Bomb Mobile est un **projet pédagogique** réalisé dans le cadre de notre
 - **Non officiel** : le projet n'est ni affilié à Iello ou aux ayants droit de Time Bomb, ni soutenu par eux. Le nom *Time Bomb*, les règles, les personnages et l'univers du jeu restent la propriété de leurs titulaires respectifs.
 
 Si vous êtes ayant droit et souhaitez qu'un contenu soit retiré ou modifié, ouvrez une issue sur le dépôt [`.github`](https://github.com/Time-Bomb-Org/.github/issues) : nous y donnerons suite rapidement.
+
+[Règles de confidentialité](https://time-bomb-org.github.io/.github/confidentialite)
