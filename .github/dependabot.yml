@@ -3,4 +3,13 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    groups:
+      # Les actions changent souvent de version majeure : une PR à part
+      # pour les relire, une autre pour tout le reste.
+      github-actions-major:
+        patterns: ["*"]
+        update-types: ["major"]
+      github-actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

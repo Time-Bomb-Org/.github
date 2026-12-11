@@ -3,6 +3,14 @@ name: Mise setup validation
 on:
   pull_request:
     types: [ready_for_review]
+    # Runners macOS et Windows : seulement quand le setup mise peut changer.
+    paths:
+      - mise.toml
+      - .gitattributes
+      - .githooks/**
+      - scripts/**
+      - tests/tooling/**
+      - .github/workflows/mise-validation.yml
   workflow_dispatch:
 
 permissions:
